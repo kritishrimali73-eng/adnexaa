@@ -7,7 +7,7 @@ const darkTheme = createTheme({
   palette: {
     mode: "dark",
     primary: {
-      main: "#e94560",
+      main: "#516ded",
     },
     background: {
       default: "#080808",
